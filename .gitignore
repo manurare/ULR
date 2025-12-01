@@ -1,0 +1,7 @@
+.vscode
+datasets/
+build/
+*.out
+test*
+check*
+*/*.zip

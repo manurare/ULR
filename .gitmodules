@@ -1,0 +1,12 @@
+[submodule "third_party/glm"]
+	path = third_party/glm
+	url = https://github.com/g-truc/glm
+[submodule "third_party/pangolin"]
+	path = third_party/pangolin
+	url = https://github.com/stevenlovegrove/Pangolin.git
+[submodule "third_party/triangle"]
+	path = third_party/triangle
+	url = https://github.com/libigl/triangle.git
+[submodule "third_party/colmap"]
+	path = third_party/colmap
+	url = https://github.com/colmap/colmap
