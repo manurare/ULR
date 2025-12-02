@@ -2,9 +2,11 @@
 
 This project is mainly based on the seminal work [Unstructured Lumigraph Rendering (ULR)](https://ics.uci.edu/~gopi/ICS280Win02/UnstructuredLumigraph.pdf). It includes an image-based renderer using explicit geometry that can render color, blending weigths and depth. The explicit geometry can be of two types: an accurate reconstruction (i.e., colmap) or a approximate coarse proxy (cube or plane).
 
-https://github.com/user-attachments/assets/6da1d5dd-2374-4b03-9073-9433bd4d7756
+https://github.com/user-attachments/assets/a8b756ac-9d9a-42a2-81ae-0e2002cd7fe9
 
-https://github.com/user-attachments/assets/2bdf2a1f-6dbc-48f4-b79b-19de851db4cb
+https://github.com/user-attachments/assets/602a6a0f-156b-42eb-96dc-e6185c6f2390
+
+
 
 ### Dependencies
 
